@@ -36686,6 +36686,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5aa6d74efba23b247b5dcc0f2a0eaafa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReceptorCliente
+  movimientoCliente: {fileID: 0}
 --- !u!65 &1989369895
 BoxCollider:
   m_ObjectHideFlags: 0
