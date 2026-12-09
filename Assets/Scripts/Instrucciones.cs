@@ -25,7 +25,7 @@ public class Instrucciones : MonoBehaviour
         panelActual = panelSiguiente;
     }
 
-    /// <summary>Botón "Siguiente": oculta el panel actual y muestra el que le pases.</summary>
+    /// Botón "Siguiente": oculta el panel actual y muestra el que le pases.
     public void Siguiente(GameObject siguientePanel)
     {
         if (panelActual != null)

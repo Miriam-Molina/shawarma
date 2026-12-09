@@ -90,7 +90,7 @@ public class ReiniciarEscena : MonoBehaviour
 
     // ---------- Botones ----------
 
-    /// <summary>Botón "Volver a jugar".</summary>
+    /// Botón "Volver a jugar".
     public void VolverAJugar()
     {
         EsReinicio = true;   // la bienvenida ya no volverá a salir
@@ -98,11 +98,11 @@ public class ReiniciarEscena : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    /// <summary>Botón "Seguir": cierra el panel y se sigue como estaba.</summary>
+    /// Botón "Seguir": cierra el panel y se sigue como estaba.
     public void Seguir()
     {
         panel.SetActive(false);
-        accionTerminada = false;   // si termina otra acción, puede volver a salir
+        accionTerminada = false;  
         clienteHaSalido = false;
     }
 }
